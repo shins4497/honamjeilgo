@@ -844,7 +844,7 @@
   <header class="merge-mast">
     <div class="merge-wrap">
       <div class="merge-top">
-        <span class="badge-pill">제주중앙여자고등학교 · 2022 개정 교육과정</span>
+        <span class="badge-pill">호남제일고등학교 · 2022 개정 교육과정</span>
         <span>진로 맞춤형 과목 선택 & 학업설계 시스템</span>
       </div>
       <div class="merge-heading">
@@ -853,7 +853,7 @@
           <p>관심 전공의 대학 권장과목을 탐색하고, 1~3학년 학기별 선택과목과 이수학점을 하나의 학업설계 계획으로 연결하세요.</p>
         </div>
         <div class="school-emblem">
-          <strong>제주중앙여자고등학교</strong>
+          <strong>호남제일고등학교</strong>
           <span>2027학년도 입학생 교육과정 편성표 기준</span>
         </div>
       </div>
@@ -1080,7 +1080,7 @@
 
     <!-- A4 인쇄 전용 레이아웃 -->
     <div id="printSummary">
-      <h1>제주중앙여자고등학교 개인별 학업설계 계획서</h1>
+      <h1>호남제일고등학교 개인별 학업설계 계획서</h1>
       <div class="printMeta">
         <span id="printStudentInfo">학번: ____________  성명: ____________</span>
         <span id="printGoalInfo">희망 전공: 미설정</span>
@@ -1117,7 +1117,7 @@
   </section>
 
   <footer class="merge-foot">
-    제주중앙여자고등학교 · 2022 개정 교육과정 진로·학업설계 지원 시스템
+    호남제일고등학교 · 2022 개정 교육과정 진로·학업설계 지원 시스템
   </footer>
 
   <script>
@@ -1197,7 +1197,7 @@
       }
     ];
 
-    // 2. 제주중앙여고 2022 개정 교육과정 편성 모델 (학기별 지정 + 선택과목군)
+    // 2. 호남제일고 2022 개정 교육과정 편성 모델 (학기별 지정 + 선택과목군)
     const CURRICULUM_TERMS = [
       {
         termId: '1-1',
